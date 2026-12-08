@@ -16,6 +16,10 @@ Exploring guest ratings and reviews from Disneyland California, Paris, and Hong 
 - Hong Kong and Paris both see their lowest ratings in August.
 - Low-rated reviews were about 8 times more likely than high-rated ones to mention "rude" and about 3 times more likely to mention "closed," suggesting service and closures drive bad experiences more than wait times.
 
+![Average guest rating by park](ratings-by-park.png)
+![Average guest rating by month](ratings-by-month.png)
+![Topics mentioned in low vs. high rated reviews](topics-comparison.png)
+
 ## Built With
 
 Python, pandas, matplotlib, Jupyter
