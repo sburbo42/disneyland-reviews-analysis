@@ -1,2 +1,2 @@
 # disneyland-reviews-analysis
-Analysis of 42,000 Disneyland guest reviews using Python and pandas, exploring what drives ratings across parks.
+Exploring guest ratings and reviews from Disneyland California, Paris, and Hong Kong with Python, pandas, and matplotlib.
